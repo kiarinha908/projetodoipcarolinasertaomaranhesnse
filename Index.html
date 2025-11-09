@@ -1,0 +1,244 @@
+<!doctype html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FECULEMA — Tecnologia e Empatia Digital</title>
+  <meta name="description" content="Feira Cultural e Étnico-Racial Maranhense — Tecnologia e Empatia Digital: Conectando Mentes para Combater o Bullying" />
+  <style>
+    :root {
+      --azul: #007bff;
+      --laranja: #ff7b00;
+      --branco: #ffffff;
+      --cinza: #6b7280;
+      font-family: 'Poppins', sans-serif;
+    }* { box-sizing: border-box; transition: all 0.3s ease; }
+body {
+  margin: 0;
+  background: linear-gradient(135deg, rgba(0,123,255,0.12), rgba(255,123,0,0.12));
+  color: #0f172a;
+}
+
+header {
+  background: linear-gradient(90deg, var(--azul), var(--laranja));
+  color: white;
+  padding: 28px 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.container { max-width: 1100px; margin: 20px auto; padding: 0 16px; }
+
+h1 { margin: 0; font-size: 32px; letter-spacing: 1px; }
+p.lead { margin: 8px 0 0; color: rgba(255,255,255,0.95); }
+
+nav { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+nav a {
+  background: rgba(255,255,255,0.2);
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover { background: rgba(255,255,255,0.4); transform: scale(1.05); }
+
+main { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 18px; }
+.card {
+  background: var(--branco);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.08);
+  border-left: 5px solid var(--laranja);
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 320px; gap: 18px; }
+@media(max-width:880px) { .grid-2 { grid-template-columns: 1fr; } nav { justify-content: center; } }
+
+h2, h3, h4 { color: var(--azul); }
+.types li { margin-bottom: 8px; }
+.muted { color: var(--cinza); }
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary { background: var(--azul); color: white; border: none; }
+.btn-primary:hover { background: #005fcc; transform: scale(1.05); }
+
+.btn-secondary { background: var(--laranja); color: white; border: none; }
+.btn-secondary:hover { background: #e86f00; transform: scale(1.05); }
+
+form label { display: block; font-weight: 600; margin-top: 12px; color: var(--azul); }
+input[type=text], textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #dbeafe;
+  background: #fbfdff;
+}
+textarea { min-height: 120px; }
+input:focus, textarea:focus { outline: none; border-color: var(--laranja); box-shadow: 0 0 4px rgba(255,123,0,0.4); }
+
+footer {
+  margin: 28px 0 60px;
+  text-align: center;
+  color: var(--cinza);
+  font-size: 14px;
+}
+
+.center { display: flex; align-items: center; gap: 8px; }
+
+.video-wrap {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.video-wrap iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.download-note {
+  background: #fff7f7;
+  border: 1px solid #ffe0e0;
+  padding: 10px;
+  border-radius: 8px;
+  color: #b91c1c;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>FECULEMA</h1>
+      <p class="lead">Feira Cultural e Étnico-Racial Maranhense — <strong>Tecnologia e Empatia Digital: Conectando Mentes para Combater o Bullying</strong></p>
+      <nav>
+        <a href="#home">Início</a>
+        <a href="#tipos">Tipos</a>
+        <a href="#acao">O que Fazer</a>
+        <a href="#neadh">NEADH</a>
+        <a href="#denuncias">Denúncias</a>
+        <a href="#video">Vídeo</a>
+      </nav>
+    </div>
+  </header>  <div class="container">
+    <main>
+      <section id="home" class="card">
+        <h2>Bem-vindos</h2>
+        <p>Projeto do <strong>IEMA Pleno Carolina — Sertão Maranhense</strong> para a FECULEMA. Nosso foco é usar a tecnologia com empatia digital para combater o bullying e o cyberbullying.</p>
+        <div style="margin-top:12px" class="center">
+          <a class="btn btn-primary" href="#denuncias">Fazer denúncia anônima</a>
+          <a class="btn btn-secondary" href="#video">Assistir vídeo</a>
+        </div>
+      </section><div class="grid-2">
+    <section id="tipos" class="card">
+      <h3>Tipos de Bullying</h3>
+      <ul class="types">
+        <li><strong>Físico:</strong> agressões, empurrões.</li>
+        <li><strong>Verbal:</strong> xingamentos, apelidos.</li>
+        <li><strong>Social:</strong> exclusão, boatos.</li>
+        <li><strong>Psicológico:</strong> humilhação, chantagem.</li>
+        <li><strong>Cyberbullying:</strong> perseguição, exposição e ataques online.</li>
+      </ul>
+    </section>
+
+    <aside class="card">
+      <h4>Recursos úteis</h4>
+      <ul>
+        <li><a href="https://disquedenuncia.ssp.ma.gov.br/" target="_blank">Disque Denúncia - Maranhão</a></li>
+        <li><a href="https://iema.ma.gov.br/?p=3868" target="_blank">IEMA — Informações do NEADH</a></li>
+        <li><a href="https://www.gov.br/mec/pt-br/escola-que-protege/bullying-e-convivencia-escolar-_-entendendo.pdf" target="_blank">Guia do MEC sobre Bullying</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <section id="acao" class="card">
+    <h3>O que fazer</h3>
+    <h4>Se você sofre</h4>
+    <ol>
+      <li>Procure um adulto de confiança.</li>
+      <li>Registre provas (prints, fotos).</li>
+      <li>Denuncie nos canais oficiais (NEADH, Disque Denúncia).</li>
+      <li>Peça apoio psicológico.</li>
+    </ol>
+    <h4>Se você presencia</h4>
+    <ul>
+      <li>Não incentive — apoie a vítima.</li>
+      <li>Reporte o caso à escola.</li>
+    </ul>
+  </section>
+
+  <section id="neadh" class="card">
+    <h3>NEADH</h3>
+    <p>O Núcleo de Estudos e Ações em Diversidade e Direitos Humanos do IEMA (NEADH) trabalha na prevenção, denúncia e acolhimento de vítimas de bullying e preconceito.</p>
+    <a class="btn btn-secondary" href="https://iema.ma.gov.br/?p=3868" target="_blank">Ver NEADH - IEMA</a>
+  </section>
+
+  <section id="denuncias" class="card">
+    <h3>Caixa de Denúncias Anônimas</h3>
+    <p class="muted small">Formulário que salva um arquivo de denúncia local. Não insira seu nome se desejar anonimato total.</p>
+    <form id="denunciaForm" onsubmit="return handleSubmit(event)">
+      <label for="descricao">O que aconteceu?</label>
+      <textarea id="descricao" required placeholder="Descreva o ocorrido..."></textarea>
+      <label for="local">Onde ocorreu?</label>
+      <input id="local" type="text" required placeholder="Ex: sala 101 / online" />
+      <label for="contato">Deseja ser contatado? (opcional)</label>
+      <input id="contato" type="text" placeholder="Telefone ou e-mail — opcional" />
+      <div style="margin-top:12px" class="center">
+        <button class="btn btn-primary" type="submit">Salvar e baixar</button>
+        <button class="btn btn-secondary" type="button" onclick="clearForm()">Limpar</button>
+      </div>
+    </form>
+    <div id="result" style="margin-top:12px"></div>
+    <div style="margin-top:12px" class="download-note">
+      Atenção: mantenha seu anonimato se preferir não se identificar.
+    </div>
+  </section>
+
+  <section id="video" class="card">
+    <h3>Vídeo educativo</h3>
+    <p>Assista ao vídeo explicativo sobre bullying e cyberbullying:</p>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/Z7RkKs2b69E" title="Vídeo educativo sobre bullying" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>Criado para IEMA Pleno Carolina — Sertão Maranhense • FECULEMA 💙🧡</p>
+  </footer>
+</main>
+
+  </div>  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const descricao = document.getElementById('descricao').value.trim();
+      const local = document.getElementById('local').value.trim();
+      const contato = document.getElementById('contato').value.trim();
+      if(!descricao || !local){ alert('Preencha os campos obrigatórios.'); return false; }
+      const data = { descricao, local, contato, timestamp: new Date().toISOString() };
+      const filename = 'denuncia_feculema_' + (new Date()).toISOString().replace(/[:.]/g,'-') + '.json';
+      const blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+      document.getElementById('result').innerHTML = '<p class="small">Denúncia salva e baixada. Entregue à coordenação ou envie por e-mail institucional.</p>';
+      document.getElementById('denunciaForm').reset(); return false;
+    }
+    function clearForm(){ document.getElementById('denunciaForm').reset(); document.getElementById('result').innerHTML=''; }
+  </script></body>
+</html>
